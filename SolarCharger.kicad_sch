@@ -6603,7 +6603,7 @@
 			)
 		)
 	)
-	(text "MPPT (LT3652, replaces LTC3130): each \"MPPT\" sheet is MPPTCharger.kicad_sch, the bench-verified mppt-board\ncharger + panel-side INA226. Panel setpoint window 12.9-25.4 V (buffered DAC 3.1 V -> 0.2 V); failsafe/default 14.6 V when\nthe MPPT controller is off (TS5A3159A open). Float 8.32 V, I_chg max 250 mA. INA226: ch1 0x40, ch2 0x41, ch3 0x44\non the panel-private MPPT_SCL/SDA bus. LT3652 BAT feeds the existing Charge OR-ing -> VCHRG -> ADM1176 path unchanged."
+	(text "MPPT (LT3652, replaces LTC3130): each \"MPPT\" sheet is MPPTCharger.kicad_sch, the bench-verified mppt-board\ncharger + panel-side INA226. Panel setpoint window 12.9-25.4 V (buffered DAC 3.1 V -> 0.2 V); failsafe/default 14.6 V when\nthe MPPT controller is off (TS5A3159A open). Float 8.32 V, I_chg max 250 mA. INA226 at 0x40\non the panel-private MPPT_SCL/SDA bus. LT3652 BAT feeds the existing Charge OR-ing -> VCHRG -> ADM1176 path unchanged."
 		(exclude_from_sim no)
 		(at 20.32 213.36 0)
 		(effects

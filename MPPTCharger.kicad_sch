@@ -10331,14 +10331,16 @@
 	)
 	(text "PANEL SET-POINT (MPPT)"
 		(exclude_from_sim no)
-		(at 79.502 116.84 0)
+		(at 40.64 104.14 0)
 		(effects
-			(font (size 2.54 2.54))
+			(font
+				(size 2.54 2.54)
+			)
 			(justify left bottom)
 		)
 		(uuid "130eb61c-0a21-4848-8bb4-11e1df01cfbc")
 	)
-	(text "Panel set-point (VIN_REG):  Vset = 2.7*(1+R7/R9) + R7*(2.7-Vdac)/R10.   DAC 0V/unpowered -> 26.3V,  hi-Z -> 14.6V,  3.3V -> 12.0V (buffered DAC 0.2-3.1V: 25.4-12.9V)."
+	(text "Panel set-point (VIN_REG):  Vset = 2.7*(1+R307/R301) + R307*(2.7-Vdac)/R304.   DAC 0V/unpowered -> 26.3V,  hi-Z -> 14.6V,  3.3V -> 12.0V (buffered DAC 0.2-3.1V: 25.4-12.9V)."
 		(exclude_from_sim no)
 		(at 30.48 228.6 0)
 		(effects
@@ -10353,12 +10355,14 @@
 		(exclude_from_sim no)
 		(at 35.56 45.72 0)
 		(effects
-			(font (size 2.54 2.54))
+			(font
+				(size 2.54 2.54)
+			)
 			(justify left bottom)
 		)
 		(uuid "d59f16f8-9e4a-4ba5-8efb-b4cf8e080c98")
 	)
-	(text "Float: 3.3V*(1+R24/R25) = 8.32 V."
+	(text "Float: 3.3V*(1+R302/R309) = 8.32 V."
 		(exclude_from_sim no)
 		(at 30.226 231.14 0)
 		(effects
@@ -10373,7 +10377,9 @@
 		(exclude_from_sim no)
 		(at 306.578 149.606 0)
 		(effects
-			(font (size 2.54 2.54))
+			(font
+				(size 2.54 2.54)
+			)
 			(justify left bottom)
 		)
 		(uuid "fbfbbb70-4887-4fc0-9ce3-040fa538b078")
@@ -14812,14 +14818,13 @@
 		(dnp no)
 		(uuid "bccee950-bf11-4237-9f30-473d10390dea")
 		(property "Reference" "TP302"
-			(at 85.582 123.46 0)
+			(at 83.82 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "MPPT_DAC"
@@ -15759,7 +15764,7 @@
 			)
 		)
 	)
-	(text "R6 = 0.5R: 81.92 mV / 0.5R = 164 mA full scale.  R4/R5/C13 = datasheet input filter (keep the resistors <= 10R)."
+	(text "R313 = 0.5R: 81.92 mV / 0.5R = 164 mA full scale.  R315/R312/C310 = datasheet input filter (keep the resistors <= 10R)."
 		(exclude_from_sim no)
 		(at 370.84 228.6 0)
 		(effects
@@ -16028,7 +16033,7 @@
 	)
 	(wire
 		(pts
-			(xy 388.62 76.2) (xy 391.16 76.2)
+			(xy 388.62 76.2) (xy 388.62 81.28)
 		)
 		(stroke
 			(width 0)
@@ -16162,7 +16167,7 @@
 		(dnp no)
 		(uuid "02430994-eafe-406f-a002-22b760524ae8")
 		(property "Reference" "R312"
-			(at 436.88 97.53 90)
+			(at 436.88 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16172,7 +16177,7 @@
 			)
 		)
 		(property "Value" "10R"
-			(at 436.88 103.13 90)
+			(at 436.88 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16465,25 +16470,25 @@
 		(dnp no)
 		(uuid "0ebf87b7-4b91-474f-b7ee-d0e02614f876")
 		(property "Reference" "R313"
-			(at 429.236 95.22 0)
+			(at 424.18 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "0R5"
-			(at 429.236 97.22 0)
+			(at 424.18 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
@@ -17141,7 +17146,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 391.16 76.2 180)
+		(at 388.62 81.28 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17151,7 +17156,7 @@
 		(dnp no)
 		(uuid "3e71716f-680b-4511-900b-4c108fa74c39")
 		(property "Reference" "#FLG05020"
-			(at 391.16 76.2 0)
+			(at 388.62 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17162,7 +17167,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 391.16 79.756 0)
+			(at 388.62 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17539,14 +17544,14 @@
 		(fields_autoplaced yes)
 		(uuid "a4a18091-f8d6-414b-8172-a080e73fb403")
 		(property "Reference" "U302"
-			(at 471.44 100 0)
+			(at 485.14 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "INA226"
@@ -17946,23 +17951,23 @@
 	)
 	(hierarchical_label "INA_A1"
 		(shape input)
-		(at 490.22 104.14 180)
+		(at 495.3 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "b760cab6-d9f0-45f2-82d5-e0e0a9366e77")
 	)
 	(hierarchical_label "INA_A0"
 		(shape input)
-		(at 490.22 106.68 180)
+		(at 495.3 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "55b1a731-2469-4e6c-a376-b6077264e0f5")
 	)
@@ -17978,7 +17983,7 @@
 		(dnp no)
 		(uuid "656c729e-d42f-463a-8d1d-b8f041cfe85f")
 		(property "Reference" "U303"
-			(at 64.77 289.56 0)
+			(at 54.61 283.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17987,7 +17992,7 @@
 			)
 		)
 		(property "Value" "TS5A3159ADBVR"
-			(at 64.77 292.1 0)
+			(at 54.61 285.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18565,7 +18570,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 106.68 290.83 0)
+		(at 119.38 290.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18575,7 +18580,7 @@
 		(dnp no)
 		(uuid "6cb04b84-e645-43e6-b70b-0b4e860b86ea")
 		(property "Reference" "C311"
-			(at 110.49 289.56 0)
+			(at 123.19 289.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18584,7 +18589,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 110.49 292.1 0)
+			(at 123.19 292.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18593,7 +18598,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 110.49 294.64 0)
+			(at 123.19 294.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18602,7 +18607,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 294.64 0)
+			(at 123.19 294.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18611,7 +18616,7 @@
 			)
 		)
 		(property "Description" "TS5A3159A V+ decoupling"
-			(at 110.49 294.64 0)
+			(at 123.19 294.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18620,7 +18625,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 110.49 294.64 0)
+			(at 123.19 294.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18629,7 +18634,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 110.49 294.64 0)
+			(at 123.19 294.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18638,7 +18643,7 @@
 			)
 		)
 		(property "LCSC Part" "C14663"
-			(at 110.49 294.64 0)
+			(at 123.19 294.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18663,7 +18668,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 287.02) (xy 106.68 284.48)
+			(xy 119.38 287.02) (xy 119.38 284.48)
 		)
 		(stroke
 			(width 0)
@@ -18673,7 +18678,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 106.68 284.48 0)
+		(at 119.38 284.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18683,7 +18688,7 @@
 		(dnp no)
 		(uuid "9bf49349-f431-4a62-a4b1-58964ff1fddf")
 		(property "Reference" "#PWR05030"
-			(at 110.49 283.21 0)
+			(at 123.19 283.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18693,7 +18698,7 @@
 			)
 		)
 		(property "Value" "3V3_MPPT"
-			(at 110.49 283.21 0)
+			(at 123.19 283.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18702,7 +18707,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.49 285.75 0)
+			(at 123.19 285.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18711,7 +18716,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 285.75 0)
+			(at 123.19 285.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18720,7 +18725,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 110.49 285.75 0)
+			(at 123.19 285.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18742,7 +18747,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 294.64) (xy 106.68 297.18)
+			(xy 119.38 294.64) (xy 119.38 297.18)
 		)
 		(stroke
 			(width 0)
@@ -18752,7 +18757,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 106.68 297.18 0)
+		(at 119.38 297.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18762,7 +18767,7 @@
 		(dnp no)
 		(uuid "055fa82a-a270-4958-ade6-c5b1ca7deb8c")
 		(property "Reference" "#PWR05031"
-			(at 110.49 295.91 0)
+			(at 123.19 295.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18772,7 +18777,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 110.49 295.91 0)
+			(at 123.19 295.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18781,7 +18786,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.49 298.45 0)
+			(at 123.19 298.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18790,7 +18795,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 298.45 0)
+			(at 123.19 298.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18799,7 +18804,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 110.49 298.45 0)
+			(at 123.19 298.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18819,7 +18824,7 @@
 			)
 		)
 	)
-	(text "Failsafe setpoint switch (panel addition, not on mppt-board):\nMCU DAC -> NO, COM -> R10. With IN low (pull-down) or the logic rail unpowered,\nthe switch is open, so the VIN_REG divider alone sets the 14.6 V default setpoint.\nOn mppt-board the DAC pin was wired straight to R10; an unpowered MCU would clamp it\nto ~0-0.6 V (setpoint ~24-26 V, near or above string Voc: no charging)."
+	(text "Failsafe setpoint switch (panel addition, not on mppt-board):\nMCU DAC -> NO, COM -> R304. With IN low (pull-down) or the logic rail unpowered,\nthe switch is open, so the VIN_REG divider alone sets the 14.6 V default setpoint.\nOn mppt-board the DAC pin was wired straight to R10 (R304 here); an unpowered MCU would clamp it\nto ~0-0.6 V (setpoint ~24-26 V, near or above string Voc: no charging)."
 		(exclude_from_sim no)
 		(at 30.48 270 0)
 		(effects
@@ -18829,5 +18834,25 @@
 			(justify left bottom)
 		)
 		(uuid "efa39cc6-7de1-48b7-b6b6-0495412a6af7")
+	)
+	(wire
+		(pts
+			(xy 490.22 104.14) (xy 495.3 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01a55bb1-bdd8-424d-a768-2ae5e3f16d09")
+	)
+	(wire
+		(pts
+			(xy 490.22 106.68) (xy 495.3 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1545f7e-8541-4583-9505-4c08b1ba73f5")
 	)
 )
